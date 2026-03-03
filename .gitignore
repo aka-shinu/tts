@@ -215,6 +215,46 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-StyleTTS2/
+# Large Files & Directories
+# -------------------------
+# Front-end / Node
+node_modules/
+.next/
+out/
+build/
+.DS_Store
 
-Models/
+# Back-end / Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# ML Models & Weights (exclude large binary files)
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.onnx
+*.safetensors
+*.tflite
+
+# Audio / Datasets (exclude large media files)
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+
+# Specific Project Directories
+backend/Models/
+backend/debug_compare/
+backend/StyleTTS2/Models/
+backend/StyleTTS2/Data/
+backend/StyleTTS2/Colab/
+backend/StyleTTS2/Demo/
+
+# Temporary / Log files
+*.log
+
