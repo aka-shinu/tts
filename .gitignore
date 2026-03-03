@@ -250,10 +250,7 @@ __pycache__/
 # Specific Project Directories
 backend/Models/
 backend/debug_compare/
-backend/StyleTTS2/Models/
-backend/StyleTTS2/Data/
-backend/StyleTTS2/Colab/
-backend/StyleTTS2/Demo/
+backend/StyleTTS2/
 
 # Temporary / Log files
 *.log
