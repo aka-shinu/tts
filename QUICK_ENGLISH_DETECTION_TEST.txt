@@ -1,0 +1,62 @@
+QUICK ENGLISH DETECTION TEST (2 minutes)
+=========================================
+
+Fast test for English detection and visual indicator.
+
+STEP 1: English Test (10 seconds)
+----------------------------------
+1. Start recording
+2. Say: "Hello, this is English"
+3. Check:
+   ✓ Text appears in transcription
+   ✓ NO yellow warning
+
+STEP 2: Non-English Test (15 seconds)
+--------------------------------------
+1. Keep recording
+2. Speak in your native language
+3. Check:
+   ✓ Yellow warning appears
+   ✓ Shows language code
+   ✓ NO transcription appears
+   ✓ Warning disappears after 5 seconds
+
+STEP 3: Mixed Test (20 seconds)
+---------------------------------
+1. Keep recording
+2. Say in English: "One"
+3. Wait 2 seconds
+4. Speak in native language
+5. Wait 2 seconds
+6. Say in English: "Two"
+7. Check:
+   ✓ "One" and "Two" appear
+   ✓ Warning appears for native language
+   ✓ NO extra words
+
+STEP 4: Background Test (15 seconds)
+-------------------------------------
+1. Keep recording
+2. Have background conversation in non-English
+3. DO NOT speak yourself
+4. Check:
+   ✓ Warning appears if non-English detected
+   ✓ NO false transcriptions
+
+RESULTS:
+========
+If ALL steps pass: English detection working correctly
+If ANY step fails: Check backend logs and frontend console
+
+
+
+
+
+
+
+
+
+
+
+
+

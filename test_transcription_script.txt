@@ -1,0 +1,91 @@
+TRANSCRIPTION TEST SCRIPT
+==========================
+
+Read each section clearly and pause between sections.
+Check that the transcription appears correctly in the app.
+
+SECTION 1: Basic Greetings
+---------------------------
+Hello, hello, hello.
+Good morning.
+How are you today?
+Thank you very much.
+
+SECTION 2: Numbers and Dates
+-----------------------------
+One, two, three, four, five.
+Today is January first, two thousand twenty-five.
+The time is three thirty PM.
+My phone number is five five five, one two three four.
+
+SECTION 3: Common Phrases
+--------------------------
+The quick brown fox jumps over the lazy dog.
+To be or not to be, that is the question.
+I think therefore I am.
+Practice makes perfect.
+
+SECTION 4: Technical Terms
+---------------------------
+Artificial intelligence and machine learning.
+WebSocket connection established.
+Real-time speech recognition.
+Background noise detection.
+
+SECTION 5: Questions and Answers
+--------------------------------
+What is your name?
+My name is test user.
+Where are you from?
+I am testing the transcription system.
+
+SECTION 6: Long Sentences
+---------------------------
+The speech-to-text transcription system uses advanced machine learning algorithms to convert spoken words into written text with high accuracy and low latency, enabling real-time communication and accessibility features for users worldwide.
+
+SECTION 7: Punctuation Test
+-----------------------------
+Question mark? Exclamation point! Period. Comma, colon: semicolon;
+
+SECTION 8: Background Noise Test
+----------------------------------
+[Speak clearly] Hello, can you hear me?
+[Whisper] This is a quiet test.
+[Normal volume] This is normal speech.
+[Louder] This is louder speech.
+
+SECTION 9: Speed Test
+---------------------
+Slow: I am speaking very slowly and clearly.
+Normal: I am speaking at a normal pace.
+Fast: I am speaking quickly to test the system.
+
+SECTION 10: Final Test
+-----------------------
+The transcription system is working correctly.
+Thank you for testing.
+Goodbye and see you next time.
+
+END OF TEST SCRIPT
+===================
+
+TESTING CHECKLIST:
+- [ ] All sections transcribed correctly
+- [ ] No hallucinations during silence
+- [ ] Audio level indicator shows activity
+- [ ] Background noise is detected
+- [ ] Connection status shows "Connected"
+- [ ] Transcription appears in real-time
+
+
+
+
+
+
+
+
+
+
+
+
+

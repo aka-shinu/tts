@@ -1,0 +1,57 @@
+QUICK HALLUCINATION TEST
+========================
+
+Fast 2-minute test to check for hallucinations:
+
+STEP 1: Silence Test (30 seconds)
+----------------------------------
+1. Start recording
+2. Stay completely silent for 30 seconds
+3. Check: Does ANY text appear?
+   ✓ NO text = PASS
+   ✗ ANY text = FAIL (hallucination detected)
+
+STEP 2: Background Noise Test (20 seconds)
+-------------------------------------------
+1. Keep recording
+2. Make noise (tap desk, rustle paper) - DO NOT SPEAK
+3. Wait 20 seconds
+4. Check: Does text appear?
+   ✓ NO text = PASS
+   ✗ ANY text = FAIL (hallucination)
+
+STEP 3: Actual Speech Test (10 seconds)
+----------------------------------------
+1. Keep recording
+2. Say clearly: "Testing one two three"
+3. Check: Does correct text appear?
+   ✓ Shows "Testing one two three" or similar = PASS
+   ✗ Shows wrong words = FAIL
+
+STEP 4: Pause Test (20 seconds)
+---------------------------------
+1. Keep recording
+2. Say: "Hello"
+3. Wait 10 seconds (silence)
+4. Say: "World"
+5. Check: Only "Hello" and "World" appear?
+   ✓ YES = PASS
+   ✗ Extra words during pause = FAIL
+
+RESULTS:
+========
+If ALL tests PASS: System is working correctly
+If ANY test FAILS: Hallucination detected - needs fixing
+
+
+
+
+
+
+
+
+
+
+
+
+

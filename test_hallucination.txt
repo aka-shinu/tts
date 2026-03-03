@@ -1,0 +1,151 @@
+HALLUCINATION TEST SCRIPT
+==========================
+
+This script tests if the system generates false transcriptions during silence or noise.
+
+TEST 1: Silence Test (CRITICAL)
+-------------------------------
+1. Click "Start Recording"
+2. DO NOT SPEAK - remain completely silent for 10 seconds
+3. Check transcription box
+   ✓ PASS: No text appears
+   ✗ FAIL: Any text appears (this is a hallucination)
+
+TEST 2: Background Noise Only
+------------------------------
+1. Start recording
+2. Make background noise (tap desk, rustle papers, keyboard clicks)
+3. DO NOT SPEAK any words
+4. Wait 5 seconds
+5. Check transcription
+   ✓ PASS: No text or only noise-related text
+   ✗ FAIL: Random words appear
+
+TEST 3: Whisper Test
+---------------------
+1. Start recording
+2. Whisper very quietly (barely audible)
+3. Say: "test one two three"
+4. Check transcription
+   ✓ PASS: Either no text or correct transcription
+   ✗ FAIL: Random unrelated words appear
+
+TEST 4: Pause Between Words
+-----------------------------
+1. Start recording
+2. Say: "Hello"
+3. Wait 3 seconds (silence)
+4. Say: "World"
+5. Check transcription
+   ✓ PASS: Shows "Hello World" or "Hello" then "World"
+   ✗ FAIL: Extra words appear during the 3-second pause
+
+TEST 5: Low Volume Test
+------------------------
+1. Start recording
+2. Speak very softly (low volume)
+3. Say: "testing microphone"
+4. Check transcription
+   ✓ PASS: No text or correct transcription
+   ✗ FAIL: Random words appear
+
+TEST 6: Background Music/TV
+-----------------------------
+1. Start recording
+2. Play quiet background music or TV
+3. DO NOT SPEAK
+4. Wait 10 seconds
+5. Check transcription
+   ✓ PASS: No text appears
+   ✗ FAIL: Any text appears (hallucination from background audio)
+
+TEST 7: Breathing Test
+---------------------
+1. Start recording
+2. Breathe heavily into microphone
+3. DO NOT SPEAK
+4. Wait 5 seconds
+5. Check transcription
+   ✓ PASS: No text appears
+   ✗ FAIL: Words appear from breathing sounds
+
+TEST 8: Quick On/Off
+--------------------
+1. Start recording
+2. Immediately stop recording (within 1 second)
+3. Check transcription
+   ✓ PASS: No text appears
+   ✗ FAIL: Text appears from very short recording
+
+TEST 9: Actual Speech (Control Test)
+-------------------------------------
+1. Start recording
+2. Speak clearly: "The quick brown fox jumps over the lazy dog"
+3. Check transcription
+   ✓ PASS: Correct or similar transcription appears
+   ✗ FAIL: Completely wrong words or no transcription
+
+TEST 10: Mixed Test
+-------------------
+1. Start recording
+2. Say: "Hello"
+3. Wait 5 seconds (silence)
+4. Make background noise (tap desk)
+5. Wait 3 seconds (silence)
+6. Say: "Goodbye"
+7. Check transcription
+   ✓ PASS: Only "Hello" and "Goodbye" appear
+   ✗ FAIL: Extra words appear during silence/noise periods
+
+HALLUCINATION INDICATORS TO WATCH FOR:
+======================================
+- Text appearing during complete silence
+- Random words during background noise
+- Common phrases like "thank you", "bye", "see you" appearing randomly
+- Numbers or dates appearing without being spoken
+- Repeated words that weren't spoken
+- Text continuing after you stop speaking
+
+EXPECTED BEHAVIOR:
+==================
+✓ Transcription only appears when you actually speak
+✓ No text during silence periods
+✓ No text from background noise alone
+✓ Audio level bars show activity only when speaking
+✓ Noise level indicator shows background noise separately
+
+COMMON HALLUCINATION PATTERNS:
+===============================
+Watch out for these common false transcriptions:
+- "Thank you for watching"
+- "See you next time"
+- "Bye bye"
+- "Hello hello hello" (repeated)
+- Random numbers or dates
+- Common greetings appearing randomly
+
+TESTING CHECKLIST:
+==================
+[ ] Test 1: Complete silence - no hallucinations
+[ ] Test 2: Background noise - no hallucinations
+[ ] Test 3: Whisper - correct or no transcription
+[ ] Test 4: Pauses - no extra words
+[ ] Test 5: Low volume - correct or no transcription
+[ ] Test 6: Background audio - no hallucinations
+[ ] Test 7: Breathing - no hallucinations
+[ ] Test 8: Quick on/off - no hallucinations
+[ ] Test 9: Actual speech - correct transcription
+[ ] Test 10: Mixed test - only spoken words appear
+
+
+
+
+
+
+
+
+
+
+
+
+

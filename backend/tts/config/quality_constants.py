@@ -1,0 +1,55 @@
+TTS_EMBEDDING_SCALE = 1.9
+TTS_DIFFUSION_STEPS = 8
+TTS_ALPHA = 0.5
+TTS_BETA = 0.7
+
+MIN_AUDIO_RMS = 0.005
+MAX_AUDIO_RMS = 0.3
+MIN_AUDIO_PEAK = 0.02
+QUALITY_RETRY_MAX = 2
+
+AUDIO_SAMPLE_RATE = 24000
+
+HIGH_PASS_CUTOFF_HZ = 80
+LOW_PASS_CUTOFF_HZ = 12000
+BOUNDARY_LOW_PASS_CUTOFF_HZ = 8000
+ATTENUATION_FREQ_HZ = 8000
+ATTENUATION_FACTOR = 0.7
+
+NOTCH_FREQUENCIES_HZ = [1000, 2000, 4000, 8000, 12000]
+NOTCH_Q_FACTOR = 50
+
+BUTTER_FILTER_ORDER = 4
+BOUNDARY_BUTTER_FILTER_ORDER = 6
+
+CLICK_DETECTION_THRESHOLD = 0.15
+SOFT_LIMITING_THRESHOLD = 0.9
+SOFT_LIMITING_COMPRESSION_RATIO = 0.5
+
+SMOOTHING_WINDOW_SIZE = 50
+BUZZ_REMOVAL_WINDOW_SIZE = 5
+TRANSITION_SMOOTHING_WINDOW_MS = 15
+
+REFERENCE_AUDIO_TRIM_TOP_DB = 20
+
+TARGET_RMS = 0.1
+PEAK_NORMALIZATION_TARGET = 0.85
+HEADROOM_DB = -3.0
+
+END_CLEAN_DURATION_MS = 300
+END_FADE_DURATION_MS = 200
+DC_OFFSET_WINDOW_MS = 50
+
+# Duration prediction: extra frames to add to last phoneme
+# Original StyleTTS2 uses 5, but we use 0 because:
+# 1. It causes artifacts past natural endpoint ("hzz" sound)
+# 2. Our end processing handles boundaries better
+# Set to 1-2 if you notice last phonemes getting cut off
+LAST_PHONEME_EXTRA_FRAMES = 5
+
+# RTF (Real-Time Factor) Performance Thresholds
+RTF_WARNING_THRESHOLD = 0.8  # Warn when approaching real-time limit
+RTF_CRITICAL_THRESHOLD = 1.0  # Critical when slower than real-time
+MIN_CHARS_PER_SEC = 15.0  # Minimum throughput for real-time English TTS
+TTFB_TARGET_MS = 500  # Target Time to First Byte in milliseconds
+

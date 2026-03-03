@@ -1,0 +1,30 @@
+QUICK TRANSCRIPTION TEST
+========================
+
+Read these phrases one at a time and verify transcription:
+
+1. Hello world
+2. Testing one two three
+3. The weather is nice today
+4. How does the microphone sound?
+5. Background noise detection test
+6. Thank you for listening
+
+Expected behavior:
+- Each phrase should appear in transcription box
+- Audio bars should show activity when speaking
+- Noise level should be visible when silent
+- No extra text should appear during silence
+
+
+
+
+
+
+
+
+
+
+
+
+

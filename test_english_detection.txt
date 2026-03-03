@@ -1,0 +1,181 @@
+ENGLISH DETECTION & VISUAL INDICATOR TEST SCRIPT
+================================================
+
+This script tests the English-only filter and visual warning indicator.
+
+PREREQUISITES:
+--------------
+- Backend server running
+- Frontend app open in browser
+- Recording started
+- Transcription display visible
+
+TEST 1: English Speech (Control Test)
+-------------------------------------
+1. Start recording
+2. Speak clearly in English: "Hello, this is a test"
+3. Expected Results:
+   ✓ Transcription appears correctly
+   ✓ NO yellow warning banner
+   ✓ Text shows: "Hello, this is a test" or similar
+
+TEST 2: Non-English Detection - Spanish
+----------------------------------------
+1. Keep recording
+2. Speak in Spanish: "Hola, cómo estás"
+3. Expected Results:
+   ✓ Yellow warning banner appears
+   ✓ Message shows: "Non-English detected: es. Only English is supported."
+   ✓ NO transcription appears
+   ✓ Warning disappears after 5 seconds
+
+TEST 3: Non-English Detection - Your Native Language
+----------------------------------------------------
+1. Keep recording
+2. Speak in your native language (whatever language you use)
+3. Expected Results:
+   ✓ Yellow warning banner appears
+   ✓ Shows detected language code
+   ✓ NO transcription appears
+   ✓ Warning auto-dismisses after 5 seconds
+
+TEST 4: Background Conversation in Non-English
+-----------------------------------------------
+1. Keep recording
+2. Have someone speak in non-English language nearby
+3. DO NOT speak yourself
+4. Expected Results:
+   ✓ Yellow warning appears if non-English detected
+   ✓ NO false transcriptions appear
+   ✓ Audio level bars may show activity
+   ✓ Warning disappears after 5 seconds
+
+TEST 5: Mixed English and Non-English
+--------------------------------------
+1. Keep recording
+2. Say in English: "Hello"
+3. Wait 2 seconds
+4. Say in your native language: [speak in native language]
+5. Wait 2 seconds
+6. Say in English: "Goodbye"
+7. Expected Results:
+   ✓ "Hello" appears in transcription
+   ✓ Yellow warning appears when non-English is spoken
+   ✓ "Goodbye" appears in transcription
+   ✓ NO hallucinations between words
+
+TEST 6: Quick Language Switch
+------------------------------
+1. Keep recording
+2. Rapidly alternate:
+   - English: "One"
+   - Native: [speak native]
+   - English: "Two"
+   - Native: [speak native]
+3. Expected Results:
+   ✓ Only English words transcribed
+   ✓ Warning appears for each non-English detection
+   ✓ No false transcriptions
+
+TEST 7: Low Confidence English
+--------------------------------
+1. Keep recording
+2. Speak English very quietly or unclearly
+3. Expected Results:
+   ✓ Either transcription appears OR warning appears
+   ✓ No hallucinations
+   ✓ System handles uncertainty gracefully
+
+TEST 8: Silence After Non-English
+----------------------------------
+1. Keep recording
+2. Speak in native language
+3. Wait 10 seconds (silence)
+4. Expected Results:
+   ✓ Warning appears when non-English detected
+   ✓ Warning disappears after 5 seconds
+   ✓ NO text appears during silence
+   ✓ NO hallucinations
+
+TEST 9: Multiple Non-English Detections
+-----------------------------------------
+1. Keep recording
+2. Speak in native language multiple times with pauses:
+   - [Native language] - wait 3 sec
+   - [Native language] - wait 3 sec
+   - [Native language] - wait 3 sec
+3. Expected Results:
+   ✓ Warning appears each time
+   ✓ Each warning auto-dismisses
+   ✓ NO transcriptions appear
+   ✓ System handles multiple detections correctly
+
+TEST 10: English After Non-English Warning
+-------------------------------------------
+1. Keep recording
+2. Speak in native language (warning appears)
+3. Immediately speak in English: "Testing English now"
+4. Expected Results:
+   ✓ Warning appears for non-English
+   ✓ Warning dismisses
+   ✓ English transcription appears correctly
+   ✓ No interference between warning and transcription
+
+VISUAL INDICATOR CHECKLIST:
+============================
+[ ] Yellow warning banner appears when non-English detected
+[ ] Warning shows correct language code
+[ ] Warning message is clear and readable
+[ ] Warning auto-dismisses after 5 seconds
+[ ] Warning doesn't interfere with transcription display
+[ ] Warning appears in correct location (transcription box)
+[ ] Warning has warning icon visible
+[ ] Warning is dark theme compatible (yellow on dark background)
+
+EXPECTED WARNING MESSAGES:
+==========================
+- "Non-English detected: [language_code]. Only English is supported."
+- Language codes examples: es (Spanish), fr (French), de (German), hi (Hindi), etc.
+
+COMMON ISSUES TO CHECK:
+=======================
+- Warning appears too frequently (may need threshold adjustment)
+- Warning doesn't appear when it should (may need sensitivity adjustment)
+- Warning stays too long (should auto-dismiss in 5 seconds)
+- Warning blocks transcription (should not interfere)
+- Warning text is cut off (check responsive design)
+
+TESTING CHECKLIST:
+==================
+[ ] Test 1: English speech works correctly
+[ ] Test 2: Spanish detection shows warning
+[ ] Test 3: Native language detection shows warning
+[ ] Test 4: Background non-English shows warning
+[ ] Test 5: Mixed languages handled correctly
+[ ] Test 6: Quick language switches handled
+[ ] Test 7: Low confidence handled gracefully
+[ ] Test 8: Silence after non-English - no hallucinations
+[ ] Test 9: Multiple detections work correctly
+[ ] Test 10: English after warning works correctly
+
+SUCCESS CRITERIA:
+================
+✓ Yellow warning appears for ALL non-English detections
+✓ NO transcriptions appear for non-English audio
+✓ English transcriptions work normally
+✓ Warning auto-dismisses correctly
+✓ No hallucinations during any test
+✓ Visual indicator is clear and informative
+
+
+
+
+
+
+
+
+
+
+
+
+
